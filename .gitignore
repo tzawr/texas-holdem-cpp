@@ -1,0 +1,11 @@
+# Compiled binary
+poker
+
+# Object files and other build output
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# macOS
+.DS_Store
